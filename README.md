@@ -13,8 +13,6 @@ Predicting the number of bikes rented each hour in Seoul's public bike-sharing s
 | XGBoost | 0.926 | 78 |
 | Persistence baseline ("next hour = this hour") | 0.614 | 199 |
 
-The final model cuts the naive forecast's error by about 60 %, on five weeks of data never used for training or model selection (23 Oct – 30 Nov 2018).
-
 ## Approach
 
 1. **Exploratory analysis:** daily commuting vs leisure patterns, seasonality, non-linear weather effects, interactive Plotly charts.
